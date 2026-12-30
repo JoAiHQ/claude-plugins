@@ -1,0 +1,9 @@
+{
+  "name": "joai-xoxno",
+  "version": "0.3.0",
+  "description": "Connect XOXNO to ChatGPT, Claude, Cursor, and other MCP clients through JoAi's hosted MCP app server.",
+  "author": {
+    "name": "JoAi",
+    "email": "support@joai.ai"
+  }
+}

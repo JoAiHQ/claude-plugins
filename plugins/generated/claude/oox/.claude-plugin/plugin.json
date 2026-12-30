@@ -1,0 +1,9 @@
+{
+  "name": "joai-oox",
+  "version": "0.3.0",
+  "description": "Connect OOX to ChatGPT, Claude, Cursor, and other MCP clients through JoAi's hosted MCP app server.",
+  "author": {
+    "name": "JoAi",
+    "email": "support@joai.ai"
+  }
+}
